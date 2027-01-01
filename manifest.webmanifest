@@ -1,0 +1,9 @@
+{
+  "name": "Apartment Planner",
+  "short_name": "Apartment Planner",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#f5f6f8",
+  "lang": "ru"
+}
